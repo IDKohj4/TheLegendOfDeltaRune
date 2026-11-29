@@ -1,0 +1,9 @@
+tlodr-[major].[minor].[patch][release type)][beta version]
+
+EXAMPLES:
+
+tlodr-1.0.0r
+
+tlodr-0.3.1b2
+
+tlodr-3.7.2b6
